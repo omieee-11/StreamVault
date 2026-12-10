@@ -28,8 +28,11 @@ Uploads and the admin password stay in this browser (IndexedDB). The four films 
 
 ## Project website
 
-The static project website lives in `docs/` and is published with GitHub Pages
-by the `Deploy project website` workflow. In the repository settings, set
-**Pages → Build and deployment → Source** to **GitHub Actions**. The project
-website is a landing page; the StreamVault app itself still needs its supported
-application deployment and is not hosted by GitHub Pages.
+The static project website lives in `docs/`. GitHub Pages publishes the
+repository's `master` branch from the root; `index.html` forwards the Pages
+homepage to `docs/`. Keep **Settings → Pages → Build and deployment → Source**
+set to **Deploy from a branch**, with branch `master` and folder `/(root)`.
+
+GitHub Pages hosts this static project landing page, not the StreamVault app.
+The app's upload/admin interface and server-side features require a supported
+application host; see `vercel.json` for the current deployment configuration.
