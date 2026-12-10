@@ -25,3 +25,11 @@ Uploads and the admin password stay in this browser (IndexedDB). The four films 
 | `/admin/videos` | Library manager |
 | `/admin/upload` | Upload |
 | `/admin/settings` | Site copy and password |
+
+## Project website
+
+The static project website lives in `docs/` and is published with GitHub Pages
+by the `Deploy project website` workflow. In the repository settings, set
+**Pages → Build and deployment → Source** to **GitHub Actions**. The project
+website is a landing page; the StreamVault app itself still needs its supported
+application deployment and is not hosted by GitHub Pages.
